@@ -6,4 +6,22 @@
         <ImplicitUsings>enable</ImplicitUsings>
     </PropertyGroup>
 
+    <ItemGroup>
+      <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.0" />
+      <PackageReference Include="Microsoft.Extensions.ML" Version="5.0.0" />
+      <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.23.2" />
+      <PackageReference Include="Microsoft.ML.OnnxTransformer" Version="5.0.0" />
+      <PackageReference Include="Microsoft.ML.Tokenizers" Version="2.0.0" />
+      <PackageReference Include="Scalar.AspNetCore" Version="2.11.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Update="Models\model.quant.onnx">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="Models\sentencepiece.bpe.model">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+    </ItemGroup>
+
 </Project>
