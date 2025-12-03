@@ -16,11 +16,11 @@
     </ItemGroup>
 
     <ItemGroup>
-        <None Update="Resources\AI\Bert\model_quantized.onnx">
-          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-        </None>
         <None Update="Resources\AI\Bert\vocab.txt">
           <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="Resources\AI\Bert\model_quantized.onnx">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
         </None>
     </ItemGroup>
 
