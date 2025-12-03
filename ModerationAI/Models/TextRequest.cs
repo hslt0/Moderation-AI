@@ -1,3 +1,3 @@
-﻿namespace ModerationAI.Models.Dto;
+﻿namespace ModerationAI.Models;
 
 public record TextRequest(string Text);

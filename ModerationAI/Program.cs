@@ -1,4 +1,4 @@
-using ModerationAI.Services;
+using ModerationAI.Services.Moderation;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);

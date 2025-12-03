@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using ModerationAI.Models.Dto;
-using ModerationAI.Services;
+using ModerationAI.Models;
+using ModerationAI.Services.Moderation;
 
 namespace ModerationAI.Controllers;
 
@@ -19,14 +19,5 @@ public class ModerationController(IModerationService moderationService) : Contro
             isSafe, 
             message = isSafe ? "Approved" : "Blocked" 
         });
-    }
-
-    [HttpPost("debug")]
-    public IActionResult Debug([FromBody] TextRequest request)
-    {
-        if (string.IsNullOrWhiteSpace(request.Text)) return BadRequest();
-
-        var scores = moderationService.AnalyzeText(request.Text);
-        return Ok(scores);
     }
 }
