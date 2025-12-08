@@ -22,9 +22,6 @@
         <None Update="Resources\AI\Bert\model_quantized.onnx">
             <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
         </None>
-        <None Update="Resources\AI\TextRecognition\cct_xs_v1_global.onnx">
-            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-        </None>
     </ItemGroup>
 
     <ItemGroup>
@@ -35,6 +32,11 @@
       <_ContentIncludedByDefault Remove="Views\Shared\_ValidationScriptsPartial.cshtml" />
       <_ContentIncludedByDefault Remove="Views\_ViewImports.cshtml" />
       <_ContentIncludedByDefault Remove="Views\_ViewStart.cshtml" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="Resources\AI\TextRecognition\" />
+      <Folder Include="Services\TextRecognition\" />
     </ItemGroup>
 
 </Project>
