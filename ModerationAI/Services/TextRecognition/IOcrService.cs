@@ -1,6 +1,4 @@
-﻿using ModerationAI.Models;
-
-namespace ModerationAI.Services.TextRecognition;
+﻿namespace ModerationAI.Services.TextRecognition;
 
 public interface IOcrService
 {

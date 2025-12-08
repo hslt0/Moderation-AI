@@ -19,7 +19,7 @@ public class TesseractOcrService : IOcrService, IDisposable
         }
         catch (Exception ex)
         {
-            throw new InvalidOperationException($"Не вдалося ініціалізувати Tesseract. Перевір чи існує папка {dataPath} і чи є там файл eng.traineddata. Помилка: {ex.Message}");
+            throw new InvalidOperationException($"Init was failed: {ex.Message}", ex);
         }
     }
 
@@ -43,7 +43,7 @@ public class TesseractOcrService : IOcrService, IDisposable
             var meanConfidence = page.GetMeanConfidence();
 
             return string.IsNullOrWhiteSpace(text)
-                ? new OcrResult(string.Empty, 0)
+                ? new OcrResult(string.Empty, meanConfidence)
                 : new OcrResult(text.Trim(), meanConfidence );
         }
         catch
