@@ -22,6 +22,9 @@
         <None Update="Resources\AI\Bert\model_quantized.onnx">
             <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
         </None>
+        <None Update="Resources\AI\TextRecognition\cct_xs_v1_global.onnx">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
     </ItemGroup>
 
     <ItemGroup>
